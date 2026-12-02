@@ -172,13 +172,17 @@ export default function ProgramsPage() {
             <h2 className="text-3xl font-bold text-[#1B3A5C] mb-4">
               Programa extramuros
             </h2>
-            <p className="text-stone-600 max-w-2xl mx-auto">
-              Acompañamiento para personas que ya salieron de prisión o están en
-              proceso de reintegración: fortalecemos sus habilidades para la vida y
-              apoyamos su inserción familiar, social y laboral.
+            <p className="text-[#E8734A] font-semibold text-lg">
+              Para abogados penalistas y defensores públicos
             </p>
           </div>
-          <div className="text-center">
+          <blockquote className="mx-auto max-w-3xl border-l-4 border-[#E8734A] bg-white p-6 md:p-8 rounded-r-lg shadow-sm">
+            <p className="text-lg md:text-xl italic text-stone-700 leading-relaxed">
+              “La evidencia de un proceso de rehabilitación puede marcar la
+              diferencia en la presentación de un caso.”
+            </p>
+          </blockquote>
+          <div className="text-center mt-8">
             <Button variant="accent" asChild>
               <Link href="/contact">Solicitar información</Link>
             </Button>
