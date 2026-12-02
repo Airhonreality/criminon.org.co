@@ -13,6 +13,10 @@ import {
   Heart,
   Home,
   Shield,
+  Check,
+  FileCheck,
+  Scale,
+  ShieldCheck,
 } from "lucide-react";
 
 export const metadata: Metadata = generatePageMetadata({
@@ -96,6 +100,73 @@ const courses = [
   },
 ];
 
+const extramurosPurpose = [
+  "Fortalecer habilidades para la vida.",
+  "Promover la responsabilidad personal.",
+  "Mejorar la comunicación y las relaciones familiares.",
+  "Apoyar la reintegración laboral, educativa y comunitaria.",
+  "Contribuir a la prevención de la reincidencia.",
+];
+
+const extramurosEvidence = [
+  "Certificado de participación.",
+  "Registro de asistencia.",
+  "Informe de avance.",
+  "Evidencia de cumplimiento de compromisos.",
+  "Plan individual de acompañamiento.",
+  "Documentación de actividades realizadas.",
+];
+
+const extramurosLaws = [
+  {
+    law: "Ley 65 de 1993",
+    text: "El tratamiento penitenciario debe realizarse conforme a la dignidad humana y a las necesidades particulares de cada persona. Se verifica mediante educación, instrucción, trabajo, actividades culturales, recreativas, deportivas y relaciones familiares.",
+  },
+  {
+    law: "Ley 906 de 2004",
+    text: "El artículo 471 permite que el condenado acompañe su solicitud de libertad condicional con documentos que prueben los requisitos exigidos en el Código Penal.",
+  },
+  {
+    law: "Ley 1709 de 2014",
+    text: "La ley fortalece el enfoque de resocialización y reintegración social. El artículo 64 establece que el juez debe valorar el adecuado desempeño y comportamiento durante el tratamiento penitenciario.",
+  },
+  {
+    law: "Ley 599 de 2000",
+    text: "Regula la libertad condicional en los artículos 64 a 66.",
+  },
+];
+
+const extramurosSteps = [
+  {
+    title: "Entrevista inicial",
+    text: "Conocemos la situación del cliente, sus necesidades y su disposición para participar.",
+  },
+  {
+    title: "Plan individual",
+    text: "Definimos metas, actividades, compromisos y tiempos de acompañamiento.",
+  },
+  {
+    title: "Acompañamiento",
+    text: "Desarrollamos talleres, sesiones y actividades orientadas a habilidades para la vida, responsabilidad y reintegración.",
+  },
+  {
+    title: "Evidencia documental",
+    text: "Entregamos certificados, informes de avance y registros de participación, previa autorización del beneficiario.",
+  },
+  {
+    title: "Apoyo a la defensa",
+    text: "El abogado decide si presenta o no la evidencia ante el juez. Criminon no interviene en la estrategia de defensa ni garantiza resultados.",
+  },
+];
+
+const extramurosCommitments = [
+  "No emite conceptos jurídicos.",
+  "No garantiza libertad condicional ni beneficios.",
+  "No reemplaza los informes oficiales del centro de reclusión.",
+  "No comparte información sin autorización del participante.",
+  "Respeta la decisión final del juez de ejecución de penas y medidas de seguridad.",
+];
+
 export default function ProgramsPage() {
   return (
     <SiteLayout>
@@ -168,24 +239,165 @@ export default function ProgramsPage() {
       {/* Programa extramuros */}
       <section id="extramuros" className="py-20 bg-stone-50 scroll-mt-20">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-8">
-            <h2 className="text-3xl font-bold text-[#1B3A5C] mb-4">
-              Programa extramuros
-            </h2>
-            <p className="text-[#E8734A] font-semibold text-lg">
-              Para abogados penalistas y defensores públicos
+          <div className="max-w-5xl mx-auto">
+            {/* Encabezado */}
+            <div className="text-center max-w-3xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1B3A5C] mb-3">
+                Criminon Extramuros
+              </h2>
+              <p className="text-[#E8734A] font-semibold text-lg">
+                Para abogados penalistas y defensores públicos
+              </p>
+            </div>
+
+            <blockquote className="mt-8 mx-auto max-w-3xl border-l-4 border-[#E8734A] bg-white p-6 md:p-8 rounded-r-lg shadow-sm">
+              <p className="text-lg md:text-xl italic text-stone-700 leading-relaxed">
+                “La evidencia de un proceso de rehabilitación puede marcar la
+                diferencia en la presentación de un caso.”
+              </p>
+            </blockquote>
+
+            <p className="mt-8 text-center text-stone-600 leading-relaxed max-w-3xl mx-auto">
+              Criminon Extramuros acompaña a personas que se encuentran fuera del
+              centro de reclusión y requieren fortalecer su proceso de rehabilitación,
+              responsabilidad y preparación para la vida en libertad.
             </p>
-          </div>
-          <blockquote className="mx-auto max-w-3xl border-l-4 border-[#E8734A] bg-white p-6 md:p-8 rounded-r-lg shadow-sm">
-            <p className="text-lg md:text-xl italic text-stone-700 leading-relaxed">
-              “La evidencia de un proceso de rehabilitación puede marcar la
-              diferencia en la presentación de un caso.”
-            </p>
-          </blockquote>
-          <div className="text-center mt-8">
-            <Button variant="accent" asChild>
-              <Link href="/contact">Solicitar información</Link>
-            </Button>
+
+            <div className="mt-14 space-y-12">
+              {/* Propósito y valor */}
+              <div className="grid lg:grid-cols-2 gap-6">
+                <div className="bg-white rounded-xl border border-stone-200 shadow-sm p-6 md:p-8">
+                  <h3 className="text-xl font-bold text-[#1B3A5C] mb-5">
+                    Nuestro propósito
+                  </h3>
+                  <ul className="space-y-3">
+                    {extramurosPurpose.map((item) => (
+                      <li key={item} className="flex gap-3 text-stone-600">
+                        <Check className="h-5 w-5 text-[#E8734A] shrink-0 mt-0.5" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="bg-white rounded-xl border border-stone-200 shadow-sm p-6 md:p-8">
+                  <h3 className="text-xl font-bold text-[#1B3A5C] mb-4">
+                    ¿Por qué puede ayudar a su cliente?
+                  </h3>
+                  <p className="text-stone-600 leading-relaxed">
+                    Cuando una persona participa de manera sostenida en un proceso de
+                    rehabilitación, puede generar evidencia concreta de compromiso,
+                    evolución y preparación para la reintegración.
+                  </p>
+                </div>
+              </div>
+
+              {/* Aportes */}
+              <div className="bg-white rounded-xl border border-stone-200 shadow-sm p-6 md:p-8">
+                <h3 className="text-xl font-bold text-[#1B3A5C] mb-5">
+                  Criminon puede aportar
+                </h3>
+                <ul className="grid sm:grid-cols-2 gap-3">
+                  {extramurosEvidence.map((item) => (
+                    <li key={item} className="flex gap-3 text-stone-600">
+                      <FileCheck className="h-5 w-5 text-[#E8734A] shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-6 text-stone-600 leading-relaxed">
+                  Criminon Extramuros puede ser una herramienta complementaria para
+                  demostrar que el cliente no solo solicita un beneficio, sino que está
+                  realizando acciones concretas para transformar su conducta.
+                </p>
+                <p className="mt-5 rounded-lg border-l-4 border-[#1B3A5C] bg-[#1B3A5C]/5 p-4 text-sm text-stone-700">
+                  <strong className="text-[#1B3A5C]">
+                    No garantizamos beneficios judiciales.
+                  </strong>{" "}
+                  Aportamos evidencia verificable de participación y avance.
+                </p>
+              </div>
+
+              {/* Marco jurídico */}
+              <div>
+                <div className="text-center max-w-3xl mx-auto mb-8">
+                  <h3 className="text-2xl font-bold text-[#1B3A5C] mb-3">
+                    Marco jurídico colombiano
+                  </h3>
+                  <p className="text-stone-600">
+                    La intervención de Criminon se enmarca en la política colombiana de
+                    resocialización, rehabilitación y reintegración social.
+                  </p>
+                </div>
+                <div className="grid md:grid-cols-2 gap-4">
+                  {extramurosLaws.map((item) => (
+                    <div
+                      key={item.law}
+                      className="bg-white rounded-lg border border-stone-200 p-5"
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        <Scale className="h-4 w-4 text-[#E8734A]" />
+                        <h4 className="font-bold text-[#1B3A5C]">{item.law}</h4>
+                      </div>
+                      <p className="text-sm text-stone-600 leading-relaxed">
+                        {item.text}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Cómo trabajamos */}
+              <div>
+                <h3 className="text-2xl font-bold text-[#1B3A5C] mb-8 text-center">
+                  Cómo trabajamos con abogados
+                </h3>
+                <ol className="grid md:grid-cols-2 gap-4">
+                  {extramurosSteps.map((step, i) => (
+                    <li
+                      key={step.title}
+                      className="bg-white rounded-lg border border-stone-200 p-5 flex gap-4"
+                    >
+                      <span className="w-9 h-9 shrink-0 rounded-full bg-[#1B3A5C] text-white text-sm font-bold flex items-center justify-center">
+                        {i + 1}
+                      </span>
+                      <div>
+                        <h4 className="font-bold text-[#1B3A5C] mb-1">
+                          {step.title}
+                        </h4>
+                        <p className="text-sm text-stone-600 leading-relaxed">
+                          {step.text}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              {/* Compromiso */}
+              <div className="bg-[#1B3A5C] rounded-xl p-6 md:p-8 text-white">
+                <h3 className="text-xl font-bold mb-3">Nuestro compromiso</h3>
+                <p className="text-stone-200 leading-relaxed mb-5">
+                  Criminon Extramuros trabaja con transparencia, confidencialidad y
+                  respeto por las competencias del sistema de justicia.
+                </p>
+                <ul className="grid sm:grid-cols-2 gap-3">
+                  {extramurosCommitments.map((item) => (
+                    <li key={item} className="flex gap-3 text-sm text-stone-200">
+                      <ShieldCheck className="h-4 w-4 text-[#E8734A] shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* CTA */}
+              <div className="text-center">
+                <Button variant="accent" size="lg" asChild>
+                  <Link href="/contact">Solicitar información</Link>
+                </Button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
