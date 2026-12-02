@@ -43,6 +43,7 @@ export const siteConfig = {
       href: "/programs",
       children: [
         { label: "Programas para Adultos", href: "/programs#adultos" },
+        { label: "Programa extramuros", href: "/programs#extramuros" },
         { label: "Cursos por Correspondencia", href: "/courses" },
       ],
     },

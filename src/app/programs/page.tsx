@@ -165,6 +165,27 @@ export default function ProgramsPage() {
         </div>
       </section>
 
+      {/* Programa extramuros */}
+      <section id="extramuros" className="py-20 bg-stone-50 scroll-mt-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-8">
+            <h2 className="text-3xl font-bold text-[#1B3A5C] mb-4">
+              Programa extramuros
+            </h2>
+            <p className="text-stone-600 max-w-2xl mx-auto">
+              Acompañamiento para personas que ya salieron de prisión o están en
+              proceso de reintegración: fortalecemos sus habilidades para la vida y
+              apoyamos su inserción familiar, social y laboral.
+            </p>
+          </div>
+          <div className="text-center">
+            <Button variant="accent" asChild>
+              <Link href="/contact">Solicitar información</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-16 bg-[#E8734A]">
         <div className="container mx-auto px-4 text-center">
