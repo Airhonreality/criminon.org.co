@@ -47,7 +47,7 @@ export function Footer() {
             <h3 className="font-semibold mb-4 text-[#C5A55A]">Programas</h3>
             <ul className="space-y-2 text-sm text-stone-300">
               {siteConfig.footer.programs.map((item) => (
-                <li key={item.href}>
+                <li key={item.label}>
                   <Link href={item.href} className="hover:text-white transition-colors">
                     {item.label}
                   </Link>
@@ -61,7 +61,7 @@ export function Footer() {
             <h3 className="font-semibold mb-4 text-[#C5A55A]">Organización</h3>
             <ul className="space-y-2 text-sm text-stone-300">
               {siteConfig.footer.organization.map((item) => (
-                <li key={item.href}>
+                <li key={item.label}>
                   <Link href={item.href} className="hover:text-white transition-colors">
                     {item.label}
                   </Link>
@@ -75,7 +75,7 @@ export function Footer() {
             <h3 className="font-semibold mb-4 text-[#C5A55A]">Involúcrate</h3>
             <ul className="space-y-2 text-sm text-stone-300">
               {siteConfig.footer.getInvolved.map((item) => (
-                <li key={item.href}>
+                <li key={item.label}>
                   <Link href={item.href} className="hover:text-white transition-colors">
                     {item.label}
                   </Link>
