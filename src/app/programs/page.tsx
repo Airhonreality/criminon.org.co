@@ -36,7 +36,14 @@ const iconMap: Record<string, React.ReactNode> = {
   Shield: <Shield className="h-6 w-6" />,
 };
 
-const courses = [
+const courses: {
+  id: string;
+  title: string;
+  objective: string;
+  description: string;
+  icon: string;
+  cover?: string;
+}[] = [
   {
     id: "camino-felicidad",
     title: "El Camino a la Felicidad",
@@ -44,6 +51,7 @@ const courses = [
     description:
       "El estudiante analiza los 21 preceptos no religiosos del folleto homónimo. Se escribe un ensayo por cada precepto, explicando cómo violar esa norma afectó su vida pasada y cómo pretenden aplicarla en el futuro.",
     icon: "BookOpen",
+    cover: "/images/covers/camino-a-la-felicidad.jpg",
   },
   {
     id: "habilidades-comunicacion",
@@ -52,6 +60,7 @@ const courses = [
     description:
       "Se estudian los componentes del ciclo de la comunicación. Incluye rutinas de entrenamiento prácticas donde el participante practica mirar fijamente a otra persona sin reaccionar, hablar con claridad y aprender a reconocer lo que otros dicen sin alterarse.",
     icon: "MessageCircle",
+    cover: "/images/covers/comunicacion.jpg",
   },
   {
     id: "herramientas-estudio",
@@ -61,6 +70,7 @@ const courses = [
     description:
       'Enseña la "Tecnología de Estudio" enfocada en tres barreras principales: la falta de masa, saltarse gradientes y la palabra malentendida. El alumno aprende a usar diccionarios de forma exhaustiva.',
     icon: "GraduationCap",
+    cover: "/images/covers/aprendiendo-a-aprender.jpg",
   },
   {
     id: "supresion",
@@ -70,6 +80,7 @@ const courses = [
     description:
       "Define los conceptos de Personalidad Antisocial y Personalidad Social. El estudiante evalúa a las personas de su pasado para entender quiénes influyeron negativamente en sus actos delictivos.",
     icon: "TrendingUp",
+    cover: "/images/covers/altibajos.jpg",
   },
   {
     id: "valores-integridad",
@@ -97,6 +108,7 @@ const courses = [
     description:
       "Explica la teoría de que los residuos de las drogas se alojan en los tejidos grasos del cuerpo durante años, nublando la mente y detonando deseos de consumir. Es un componente teórico que complementa los cursos anteriores.",
     icon: "Shield",
+    cover: "/images/covers/como-vencer-las-adicciones.jpg",
   },
 ];
 
@@ -204,17 +216,27 @@ export default function ProgramsPage() {
           </div>
 
           <div className="space-y-8">
-            {courses.map((course, i) => (
+            {courses.map((course) => (
               <Card key={course.id} className="overflow-hidden hover:shadow-lg transition-shadow">
                 <CardContent className="p-0">
                   <div className="flex flex-col md:flex-row">
-                    <div className="w-full md:w-64 bg-[#1B3A5C] flex items-center justify-center p-8">
-                      <div className="text-center text-white">
-                        <div className="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                          {iconMap[course.icon]}
+                    <div className="w-full md:w-64 bg-[#1B3A5C] flex items-center justify-center p-6 md:p-8">
+                      {course.cover ? (
+                        <Image
+                          src={course.cover}
+                          alt={`Portada del curso ${course.title}`}
+                          width={400}
+                          height={560}
+                          sizes="(min-width: 768px) 16rem, 40vw"
+                          className="w-36 md:w-full h-auto rounded-md shadow-2xl"
+                        />
+                      ) : (
+                        <div className="text-center text-white">
+                          <div className="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto">
+                            {iconMap[course.icon]}
+                          </div>
                         </div>
-                        <div className="text-sm text-stone-300">Curso {i + 1}</div>
-                      </div>
+                      )}
                     </div>
                     <div className="flex-1 p-6 md:p-8">
                       <h3 className="text-xl font-bold text-[#1B3A5C] mb-2">
