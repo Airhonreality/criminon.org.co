@@ -90,6 +90,7 @@ const courses: {
     description:
       "Introduce los conceptos de Overs (actos dañinos) y Withholds (ocultar activamente esos actos). El participante escribe una confesión detallada de sus transgresiones pasadas.",
     icon: "Heart",
+    cover: "/images/covers/valores-personales-integridad.jpg",
   },
   {
     id: "condiciones-vida",
@@ -99,6 +100,7 @@ const courses: {
     description:
       "Introduce las Fórmulas de las Condiciones, pasos secuenciales asignados a diferentes estados de la vida. El estudiante identifica en qué nivel se encuentra un área específica y aplica los pasos correspondientes.",
     icon: "Home",
+    cover: "/images/covers/como-mejorar-las-condiciones-en-la-vida.jpg",
   },
   {
     id: "superando-adiccion",
