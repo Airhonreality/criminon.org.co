@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
 import Image from "next/image";
+import { OfficialVideoSection } from "@/components/sections/video-section";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Quiénes Somos",
@@ -17,23 +18,19 @@ export default function AboutPage() {
   return (
     <SiteLayout>
       {/* Hero */}
-      <section className="relative h-[400px]">
-        <Image
-          src="/images/facilities/criminon-building.jpg"
-          alt="Edificio Criminon"
-          fill
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-[#1B3A5C]/80" />
-        <div className="relative container mx-auto px-4 h-full flex items-center">
-          <div className="text-white max-w-2xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Quiénes Somos</h1>
-            <p className="text-lg text-stone-200">
-              Más de 50 años restaurando vidas y construyendo comunidades sin crimen.
-            </p>
-          </div>
+      <section className="bg-[#1B3A5C] py-16">
+        <div className="container mx-auto px-4 text-center">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+            Quiénes Somos
+          </h1>
+          <p className="text-lg text-stone-300 max-w-2xl mx-auto">
+            Más de 50 años restaurando vidas y construyendo comunidades sin crimen.
+          </p>
         </div>
       </section>
+
+      {/* Video oficial */}
+      <OfficialVideoSection />
 
       {/* Mission */}
       <section className="py-20 bg-white">
