@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Criminon Colombia",
-  title: "Criminon Colombia - Rehabilitación Criminal Efectiva",
+  title: "Criminon Colombia - rehabilitación criminal efectiva",
   description:
     "Criminon —significa «sin crimen»— es una organización internacional sin fines de lucro dedicada a la rehabilitación y reforma de personas con antecedentes penales en Colombia.",
   url: "https://criminoncolombia.org",

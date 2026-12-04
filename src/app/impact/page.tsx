@@ -8,7 +8,7 @@ import Image from "next/image";
 import { Globe, Calendar, Building, Users, Award, BookOpen, TrendingDown } from "lucide-react";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Nuestro Impacto",
+  title: "Nuestro impacto",
   description:
     "Descubre el impacto de Criminon en la rehabilitación criminal: más de 50 años transformando vidas en 23 países.",
   path: "/impact",

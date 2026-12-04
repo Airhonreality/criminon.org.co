@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Lo Que Hacemos - Programas",
+  title: "Lo que hacemos",
   description:
     "Conoce los programas de rehabilitación de Criminon: El Camino a la Felicidad, Habilidades de Comunicación, Herramientas de Estudio y más.",
   path: "/programs",

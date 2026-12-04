@@ -8,7 +8,7 @@ import Image from "next/image";
 import { OfficialVideoSection } from "@/components/sections/video-section";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Quiénes Somos",
+  title: "Quiénes somos",
   description:
     "Conoce la historia de Criminon, una organización internacional dedicada a la rehabilitación criminal desde 1952. Llegó a Colombia en 2005.",
   path: "/about",

@@ -6,7 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen, Users, Building, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Solicitar un Curso",
+  title: "Solicitar un curso",
   description:
     "Solicita un curso de Criminon para tu institución, centro penitenciario o comunidad.",
   path: "/courses/request",
