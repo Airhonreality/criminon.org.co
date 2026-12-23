@@ -131,9 +131,9 @@ export const siteConfig = {
       title: "Criminon Colombia",
       description:
         "Conoce nuestra misión y el trabajo de Criminon Colombia por la rehabilitación y la prevención del delito.",
-      src: "media/video-oficial-criminon-colombia.mp4",
+      src: "outbound/2026-12-23/0f5a10ec-07ab-46ff-ad8d-53291ce1ea76-video-oficial-criminon-desmovilizados.mp4",
       poster: "/images/media/video-oficial-criminon-inicio.jpg",
-      duration: "9:00",
+      duration: "8:47",
     },
   },
   impactStats: [
